@@ -7,10 +7,9 @@ Shared documents for a senior project on allocating limited building power betwe
 | Status | File | Purpose |
 | --- | --- | --- |
 | **Final template** | [Senior Project template_Final Version.docx](<template/Senior Project template_Final Version.docx>) | Formatting and report-structure template. It is **not** the finished project report. |
-| **Main work in progress** | [Senior Project Working Draft - Public Copy.docx](<drafts/Senior Project Working Draft - Public Copy.docx>) | Current manuscript snapshot. Some template placeholders and unfinished sections remain. Student ID numbers are withheld in this public copy. |
-| **Current related-work draft** | [EV Charging Related Work - Revised with ML.docx](<drafts/EV Charging Related Work - Revised with ML.docx>) | Most recent Sections 2.2–2.3 draft, including the proposed machine-learning forecasting extension. Review before merging into the main manuscript. |
-| **Previous related-work draft** | [EV Charging Related Work - Revised.docx](<drafts/EV Charging Related Work - Revised.docx>) | Earlier edited version, kept for comparison. It does not include the ML study. |
-| **Raw research draft** | [Elicit related-work output](<research/Elicit - EV Charging Related Work Ranking and Draft Sections 2.2–2.3.docx>) | Elicit's initial ranking and generated text. It contains working notes and citation issues; use the revised draft above for current prose. |
+| **Main work in progress** | [Senior Project Working Draft.docx](<Senior Project Working Draft.docx>) | Current saved manuscript snapshot. Student ID numbers are withheld in this public copy. |
+| **History** | [Earlier standalone drafts](history/) | Chapter 1 and related-work drafts previously filed in this repository. The current working draft is the file to edit. |
+| **Raw research draft** | [Elicit related-work output](<research/Elicit - EV Charging Related Work Ranking and Draft Sections 2.2–2.3.docx>) | Elicit's initial ranking and generated text. It contains working notes and citation issues; verify against the source papers. |
 | **Concept brief** | [02_Two_Port_EV_Charging_Proposal.pdf](<proposal/02_Two_Port_EV_Charging_Proposal.pdf>) | Proposed technical scope and evaluation plan, dated 6 November 2026. Plans may change as the project develops. |
 
 The [research screenshots](research/) show search results from **Kira's Pawn**. They are search leads, not verified references. The writing tool itself is maintained in its [separate GitHub repository](https://github.com/NasirAldeen/kiras-pawn).
